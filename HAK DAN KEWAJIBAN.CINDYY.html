@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hak dan Kewajiban Anak</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+    }
+    body {
+      background-image: url('bg.jpg');
+      background-size: cover;
+      background-attachment: fixed;
+      color: #333;
+    }
+    header {
+      background-color: rgba(255, 255, 255, 0.85);
+      padding: 15px 0;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+    nav {
+      background-color: #ff9ec7;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 10px;
+      margin: 6px 4px;
+      border-radius: 20px;
+      background-color: #e75480;
+      display: inline-block;
+      transition: background 0.3s;
+      font-weight: bold;
+    }
+    nav a:hover {
+      background-color: #d1477a;
+    }
+    section {
+      padding: 30px 20px;
+      max-width: 900px;
+      margin: 30px auto;
+      background-color: rgba(255, 255, 255, 0.9);
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    h1, h2 {
+      color: #e75480;
+      text-align: center;
+      margin-bottom: 25px;
+    }
+    .hidden { display: none; }
+
+    /* Gaya Kuis */
+    .quiz-container {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .question {
+      font-size: 1.2em;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+    .option {
+      display: block;
+      padding: 12px;
+      margin: 10px 0;
+      background: #ffebf2;
+      border: 2px solid #e75480;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .option:hover {
+      background: #ffd6e7;
+    }
+    .option.selected {
+      background: #ffafd1;
+      border-color: #d1477a;
+    }
+    .btn {
+      background: #e75480;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      font-size: 1.1em;
+      border-radius: 20px;
+      cursor: pointer;
+      margin-top: 20px;
+      font-weight: bold;
+    }
+    .btn:hover {
+      background: #d1477a;
+    }
+    .result {
+      text-align: center;
+      font-size: 1.4em;
+      font-weight: bold;
+      color: #e75480;
+      margin: 30px 0;
+    }
+    .emoji {
+      font-size: 3em;
+      margin-bottom: 15px;
+    }
+
+    /* Gaya Video */
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      height: 0;
+      padding-bottom: 56.25%;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      margin: 15px auto;
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>📚 Hak dan Kewajiban Anak</h1>
+  </header>
+
+  <nav>
+    <a href="#" onclick="showSection('beranda')">Beranda</a>
+    <a href="#" onclick="showSection('hak')">Apa itu Hak?</a>
+    <a href="#" onclick="showSection('kewajiban')">Apa itu Kewajiban?</a>
+    <a href="#" onclick="showSection('sekolah')">Contoh di Sekolah</a>
+    <a href="#" onclick="showSection('rumah')">Contoh di Rumah</a>
+    <a href="#" onclick="showSection('masyarakat')">Contoh di Masyarakat</a>
+    <a href="#" onclick="showSection('quiz')">Quiz</a>
+    <a href="#" onclick="showSection('perangkat')">Perangkat Pembelajaran</a>
+  </nav>
+
+  <!-- Beranda -->
+  <section id="beranda" class="content">
+    <h2>Selamat Datang, Sobat Cerdas! 😊</h2>
+    <img src="bgcindy.jpeg" alt="Ilustrasi anak-anak" style="max-width:300px; display:block; margin:0 auto;" />
+    <p style="text-align:center;">Klik menu di atas untuk mulai belajar!</p>
+  </section>
+
+  <!-- Hak -->
+  <section id="hak" class="content hidden">
+    <h2>Apa itu Hak?</h2>
+    <img src="header.jpeg" alt="Hak" style="max-width:300px; display:block; margin:0 auto;" />
+    <p style="text-align:center;">Hak adalah sesuatu yang boleh kita dapatkan dan kita gunakan. Hak itu seperti hadiah atau fasilitas yang memang menjadi milik kita sebagai manusia. Bayangkan kamu beli roti di kantin. Karena kamu sudah bayar, kamu berhak menerima roti itu. Hak juga begitu—kamu boleh menerima hal-hal yang memang menjadi milikmu. 👉 Hak berarti sesuatu yang kita harus terima.</p>
+  </section>
+
+  <!-- Kewajiban -->
+  <section id="kewajiban" class="content hidden">
+    <h2>Apa itu Kewajiban?</h2>
+    <img src="wajib.jpeg" alt="Kewajiban" style="max-width:300px; display:block; margin:0 auto;" />
+    <p style="text-align:center;">Kewajiban adalah sesuatu yang harus kita lakukan. Kalau hak itu apa yang kita dapat, maka kewajiban itu apa yang kita kerjakan. Jika kamu meminjam pensil dari teman, kamu punya hak memakai pensil itu. Tetapi kamu juga punya kewajiban untuk mengembalikannya dengan baik. 👉 Kewajiban berarti sesuatu yang kita harus lakukan dengan tanggung jawab.</p>
+  </section>
+
+  <!-- Sekolah -->
+  <section id="sekolah" class="content hidden">
+    <h2>Contoh di Sekolah</h2>
+    <img src="schol.jpeg" alt="Sekolah" style="max-width:300px; display:block; margin:0 auto;" />
+    <p><strong>Hak:</strong> belajar, bermain, punya teman.</p>
+    <p><strong>Kewajiban:</strong> pakai seragam, kerjakan tugas, jaga ketertiban.</p>
+  </section>
+
+  <!-- Rumah -->
+  <section id="rumah" class="content hidden">
+    <h2>Contoh di Rumah</h2>
+    <img src="rmh.jpeg" alt="Rumah" style="max-width:300px; display:block; margin:0 auto;" />
+    <p><strong>Hak:</strong> makan, bermain, tidur cukup.</p>
+    <p><strong>Kewajiban:</strong> merapikan kamar, bantu orang tua.</p>
+  </section>
+
+  <!-- Masyarakat -->
+  <section id="masyarakat" class="content hidden">
+    <h2>Contoh di Masyarakat</h2>
+    <img src="hakdnm.jpeg" alt="Masyarakat" style="max-width:300px; display:block; margin:0 auto;" />
+    <p><strong>Hak:</strong> bermain di taman, dapat udara segar.</p>
+    <p><strong>Kewajiban:</strong> tidak buang sampah, hormati tetangga.</p>
+  </section>
+
+  <!-- ✨ QUIZ ✨ -->
+  <section id="quiz" class="content hidden">
+    <h2>🎉 Ayo Ikuti Quiz! 🎉</h2>
+    <p style="text-align:center;">Pilih jawaban yang benar, ya!</p>
+    <div class="quiz-container">
+      <div id="quiz-content"></div>
+    </div>
+  </section>
+
+  <!-- ✨ PERANGKAT PEMBELAJARAN – VIDEO ✨ -->
+  <section id="perangkat" class="content hidden">
+    <h2>Perangkat Pembelajaran: Video Pembelajaran</h2>
+    <p style="text-align:center;">Tonton video berikut untuk belajar lebih seru!</p>
+    <div id="video-list"></div>
+  </section>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('.content').forEach(sec => sec.classList.add('hidden'));
+      document.getElementById(id).classList.remove('hidden');
+    }
+
+    // === SOAL KUIS ===
+    const questions = [
+      { question: "1. Contoh HAK di rumah adalah...", options: ["Merapikan kamar", "Mendapat makanan", "Menyapu halaman"], answer: 1 },
+      { question: "2. Apa kewajibanmu di sekolah?", options: ["Bermain sepuasnya", "Mendapat nilai bagus", "Mengerjakan tugas"], answer: 2 },
+      { question: "3. Di masyarakat, kamu BERHAK untuk...", options: ["Bermain di taman yang aman", "Membuang sampah sembarangan", "Ribut dengan tetangga"], answer: 0 },
+      { question: "4. Kewajiban terhadap orang tua adalah...", options: ["Meminta mainan terus", "Menghormati dan membantu", "Tidur seharian"], answer: 1 },
+      { question: "5. Yang termasuk HAK di sekolah adalah...", options: ["Mendapat pelajaran dari guru", "Membuang sampah sembarangan", "Tidak mengerjakan PR"], answer: 0 }
+    ];
+
+    // === LOGIKA KUIS ===
+    let currentQuestion = 0;
+    let score = 0;
+    let userAnswers = [];
+
+    function showQuestion(index) {
+      const q = questions[index];
+      let optionsHTML = q.options.map((opt, i) => 
+        `<label class="option" onclick="selectOption(${i})">${['A','B','C'][i]}. ${opt}</label>`
+      ).join('');
+      document.getElementById('quiz-content').innerHTML = `
+        <div class="question">${q.question}</div>
+        ${optionsHTML}
+        <button class="btn" id="next-btn" onclick="nextQuestion()" disabled>Lanjut ➡️</button>
+      `;
+    }
+
+    function selectOption(optionIndex) {
+      userAnswers[currentQuestion] = optionIndex;
+      document.querySelectorAll('.option').forEach((opt, i) => {
+        opt.classList.toggle('selected', i === optionIndex);
+      });
+      document.getElementById('next-btn').disabled = false;
+    }
+
+    function nextQuestion() {
+      if (userAnswers[currentQuestion] === questions[currentQuestion].answer) score++;
+      currentQuestion++;
+      if (currentQuestion < questions.length) showQuestion(currentQuestion);
+      else showResult();
+    }
+
+    function showResult() {
+      const emoji = score === 5 ? '🌟' : score >= 3 ? '👍' : '💡';
+      document.getElementById('quiz-content').innerHTML = `
+        <div class="emoji">${emoji}</div>
+        <div class="result">Kamu mendapat ${score} dari ${questions.length}!</div>
+        <p style="text-align:center; font-size:1.1em;">
+          ${score === 5 ? 'Wah, kamu jago!' : score >= 3 ? 'Bagus! Terus belajar ya!' : 'Belum pas, coba baca lagi materinya!'}
+        </p>
+        <div style="text-align:center;">
+          <button class="btn" onclick="restartQuiz()">Main Lagi? 🔄</button>
+        </div>
+      `;
+    }
+
+    function restartQuiz() {
+      currentQuestion = 0; score = 0; userAnswers = [];
+      showQuestion(0);
+    }
+
+    // === VIDEO YOUTUBE (DIPERBAIKI) ===
+    const videoLinks = [
+      "https://youtu.be/1wKUaQi5kyk"
+    ];
+
+    function getYouTubeId(url) {
+      const regExp = /^.*(youtu\.be\/|v\/|u\/\w\/|embed\/|watch\?v=|&v=)([^#&?]{11}).*/;
+      const match = url.match(regExp);
+      return match ? match[2] : null;
+    }
+
+    function renderVideos() {
+      const container = document.getElementById('video-list');
+      container.innerHTML = '';
+      videoLinks.forEach(link => {
+        const id = getYouTubeId(link);
+        if (id) {
+          const div = document.createElement('div');
+          div.className = 'video-wrapper';
+          div.innerHTML = `<iframe src="https://www.youtube.com/embed/${id}?rel=0" allowfullscreen></iframe>`;
+          container.appendChild(div);
+        }
+      });
+    }
+
+    // === INISIALISASI ===
+    document.addEventListener('DOMContentLoaded', () => {
+      renderVideos();
+      showQuestion(0);
+    });
+  </script>
+
+</body>
+</html>
